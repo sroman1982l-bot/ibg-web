@@ -1,35 +1,23 @@
 {
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-11",
   "items": [
     {
-      "date": "2026-07-30",
-      "title": "Recordatorio: ratificación de matrícula el 8 y 9 de diciembre",
-      "summary": "Para Educación Preescolar, Primaria y Secundaria, el MEP fijó la ratificación de matrícula del 8 al 9 de diciembre de 2026. Consulte el trámite en su centro educativo.",
-      "url": "https://mep.go.cr/noticias/prematricula-curso-lectivo-2027-sera-3-14-agosto?page=272"
+      "date": "2026-12-10",
+      "title": "Datos abiertos sobre las bibliotecas escolares",
+      "summary": "El MEP habilitó una herramienta para consultar indicadores de bibliotecas escolares por centro educativo y dirección regional, con actualización mensual.",
+      "url": "https://www.mep.go.cr/noticias/mep-pone-disposicion-ciudadania-datos-abiertos-sobre-gestion-bibliotecas-escolares"
+    },
+    {
+      "date": "2026-12-08",
+      "title": "Encuentro nacional de estudiantes con alto potencial",
+      "summary": "Cerca de 200 estudiantes de las 27 direcciones regionales participaron en talleres de matemática, robótica, realidad virtual y astrofísica.",
+      "url": "https://www.mep.go.cr/noticias/mep-reunio-200-estudiantes-alto-potencial-todo-pais-potenciar-sus-talentos-habilidades"
     },
     {
       "date": "2026-12-07",
-      "title": "93 estudiantes reconocidos en la Olimpiada de Matemática de primaria",
-      "summary": "El MEP reconoció a 93 medallistas de OLCOMEP 2026. La primera etapa de la competencia contó con 18.200 estudiantes.",
+      "title": "93 medallistas en la Olimpiada de Matemática de primaria",
+      "summary": "El MEP reconoció a 93 estudiantes medallistas de la Olimpiada Costarricense de Matemática para la Educación Primaria 2026.",
       "url": "https://www.mep.go.cr/noticias/93-estudiantes-destacan-su-talento-olimpiada-costarricense-matematicas-educacion-primaria"
-    },
-    {
-      "date": "2026-12-04",
-      "title": "Festival de las Artes: cierre de los encuentros nacionales",
-      "summary": "El MEP reportó la participación de 11.071 estudiantes en los encuentros nacionales, que concluyeron el 4 de diciembre.",
-      "url": "https://mep.go.cr/noticias/festival-estudiantil-artes-concluye-sus-encuentros-nacionales-participacion-11-071"
-    },
-    {
-      "date": "2026-12-03",
-      "title": "Nombramientos docentes: avances y próximas etapas",
-      "summary": "El MEP informó sobre la revisión de solicitudes y el pilotaje de la prueba de idoneidad docente, previsto del 7 al 9 de diciembre.",
-      "url": "https://www.mep.go.cr/noticias/mep-informa-avances-proximas-fechas-procesos-nombramiento-propiedad-docente?page=1"
-    },
-    {
-      "date": "2026-12-03",
-      "title": "Robótica: estudiantes de Coto presentan sus proyectos",
-      "summary": "Más de 100 estudiantes compartieron proyectos de robótica en la Escuela Central Río Claro, en Golfito.",
-      "url": "https://www.mep.go.cr/noticias/mas-100-estudiantes-transformaron-ideas-innovacion-festival-robotica-coto"
     }
   ]
 }
