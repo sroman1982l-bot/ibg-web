@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-16",
+  "checked_at": "2026-12-17",
   "items": [
     {
       "date": "2026-12-14",
@@ -14,6 +14,12 @@
       "url": "https://dgec.mep.go.cr/noticias/convocatoria-extraordinaria-de-la-prueba-2-de-educacion-diversificada-a-distancia-se-aplicara-en-enero-2027/"
     },
     {
+      "date": "2026-12-16",
+      "title": "Calendario escolar 2027: las clases empiezan el 1.º de marzo",
+      "summary": "El curso lectivo terminará el 30 de noviembre. El MEP ofrece calendarios específicos para preescolar, primaria, secundaria y educación de personas jóvenes y adultas.",
+      "url": "https://www.mep.go.cr/noticias/mep-publica-calendario-escolar-2027-curso-lectivo-iniciara-1o-marzo"
+    },
+    {
       "date": "2026-12-15",
       "title": "Estudiantes de Santa Cruz presentan proyectos de robótica en inglés",
       "summary": "En el encuentro STEAM y Robótica Educativa, estudiantes de preescolar, primaria y secundaria mostraron cómo usan la programación y la robótica para resolver problemas cotidianos.",
@@ -24,12 +30,6 @@
       "title": "Datos abiertos sobre las bibliotecas escolares",
       "summary": "El MEP habilitó una herramienta para consultar indicadores de bibliotecas escolares por centro educativo y dirección regional, con actualización mensual.",
       "url": "https://www.mep.go.cr/noticias/mep-pone-disposicion-ciudadania-datos-abiertos-sobre-gestion-bibliotecas-escolares"
-    },
-    {
-      "date": "2026-12-08",
-      "title": "Encuentro nacional de estudiantes con alto potencial",
-      "summary": "Cerca de 200 estudiantes de las 27 direcciones regionales participaron en talleres de matemática, robótica, realidad virtual y astrofísica.",
-      "url": "https://www.mep.go.cr/noticias/mep-reunio-200-estudiantes-alto-potencial-todo-pais-potenciar-sus-talentos-habilidades"
     }
   ]
 }
