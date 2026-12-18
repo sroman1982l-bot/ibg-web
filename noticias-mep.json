@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-17",
+  "checked_at": "2026-12-18",
   "items": [
     {
       "date": "2026-12-14",
@@ -14,6 +14,12 @@
       "url": "https://dgec.mep.go.cr/noticias/convocatoria-extraordinaria-de-la-prueba-2-de-educacion-diversificada-a-distancia-se-aplicara-en-enero-2027/"
     },
     {
+      "date": "2026-12-17",
+      "title": "1.064 personas obtuvieron su título de bachillerato con el programa BEE",
+      "summary": "El MEP y la UNED celebraron en Belén la graduación de la octava generación del Bachillerato para la Empleabilidad y el Emprendimiento.",
+      "url": "https://www.mep.go.cr/noticias/mas-1000-personas-se-graduan-bachillerato-empleabilidad-emprendimiento-bee"
+    },
+    {
       "date": "2026-12-16",
       "title": "Calendario escolar 2027: las clases empiezan el 1.º de marzo",
       "summary": "El curso lectivo terminará el 30 de noviembre. El MEP ofrece calendarios específicos para preescolar, primaria, secundaria y educación de personas jóvenes y adultas.",
@@ -24,12 +30,6 @@
       "title": "Estudiantes de Santa Cruz presentan proyectos de robótica en inglés",
       "summary": "En el encuentro STEAM y Robótica Educativa, estudiantes de preescolar, primaria y secundaria mostraron cómo usan la programación y la robótica para resolver problemas cotidianos.",
       "url": "https://www.mep.go.cr/noticias/estudiantes-santa-cruz-demuestran-como-tecnologia-transforma-aprendizaje-aula"
-    },
-    {
-      "date": "2026-12-10",
-      "title": "Datos abiertos sobre las bibliotecas escolares",
-      "summary": "El MEP habilitó una herramienta para consultar indicadores de bibliotecas escolares por centro educativo y dirección regional, con actualización mensual.",
-      "url": "https://www.mep.go.cr/noticias/mep-pone-disposicion-ciudadania-datos-abiertos-sobre-gestion-bibliotecas-escolares"
     }
   ]
 }
